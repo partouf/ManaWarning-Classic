@@ -2,6 +2,6 @@
 ## Interface: 40402
 ## SavedVariablesPerCharacter: ManaWarning_Settings
 ## Title: ManaWarning-Classic
-## Version: 1.5
+## Version: 1.6
 ## X-eMail: partouf@gmail.com
 ManaWarning-Classic.xml
